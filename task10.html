@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <link rel="icon" type="image.png"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7gLvxBs-D6BleWG2yeqtB0AtjMh64NykLomG5pp78Bw&s=10" />
+    <style>
+        .main {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            margin:50px;
+            
+        }
+        .main img {
+            width: 200px;
+            height: 200px;
+            border: 1px solid rgba(128, 128, 128, 0.356);
+            transition: transform 1s ease-in;
+            padding: 20px;
+            box-shadow: 0px 10px 40px brown;
+        }
+        .one {
+            border: 1px solid gray;
+            background-color: tan;
+            border-radius: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .main img:hover {
+            opacity: 0.6;
+            transform: rotate(45deg);
+        }
+        p{
+            color: aliceblue;
+        }
+        h2{
+            color: brown;
+        }
+        .btn{
+           padding:10px;
+           border-radius: 16px;
+           background-color: brown;
+           color:aliceblue;
+           border: 1px solid white;
+           font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="one">
+            <h2>Laptop</h2>
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTePFJEPgOkwx3O9McPOjLupfF83mAHpAf-aXFqqkc1WTQo-tXsLHovOOCk&s=10" />
+            <p>A computer is an electronic device that manipulates data according to a set of instructions. It takes raw
+                information (input), processes it, stores it, and produces a meaningful result (output)</p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2> Mobile</h2>
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC5yi5tBqeYpLIWjI096XuGWJza-OArE-HhsMyY_4VIQ&s=10" />
+            <p>smartphones are essential central hubs for daily communication, photography, and app usage.</p>
+            <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Tab</h2>
+            <img
+                src="https://assets.aboutamazon.com/dims4/default/316f2b0/2147483647/strip/true/crop/900x900+371+0/resize/605x605!/quality/90/?url=https%3A%2F%2Famazon-blogs-brightspot.s3.amazonaws.com%2Fc6%2F36%2F0023f6b9411da5163a43a043b7a1%2Fabout-amazon-inline-archive010-respitev2-tab-2022-0150-pho-q2-raspb-nket-0015-1.jpg" />
+            <p> Unlike older devices, Matter communicates locally via Wi-Fi or Thread, meaning your devices respond
+                instantly without routing through the cloud.</p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Mouse</h2>
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj4rqpwOTeo9JZipk-SmPNYOUhxNLq8kOXBsNqKvCWx2e-35FNg_rQVas&s=10" />
+            <p>A "mouse" can refer to a handheld computer input device or a small, nocturnal rodent. The term depends
+                entirely on whether you are looking for tech gear or information about nature.</p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Monitor</h2>
+            <img
+                src="https://images.philips.com/is/image/philipsconsumer/68371fe45c754fe786beb01200934b68?wid=700&hei=700&$pnglarge$" />
+            <p>The specifications and technology of a monitor display matter significantly depending on your usage.</p>
+            <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Buds</h2>
+            <img
+                src="https://vlebazaar.in/image/cache/catalog//B0CDRZ6WM1/realme-Buds-Air-5-Pro-Truly-Wireless-in-Ear-Earbuds-with-50dB-ANC-realBoost-Dual-1500x1500.jpg" />
+            <p>Earbuds with a smart display built right into the charging case (often called "display TWS" or "smart
+                case buds") </p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Speaker</h2>
+            <img src="https://m.media-amazon.com/images/I/7145QM-EBcL._AC_UF1000,1000_QL80_.jpg" />
+            <p>Music speakers are the most critical element in your audio setup—having a bigger impact on sound quality
+                than amplifiers or cables.</p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Watch</h2>
+            <img
+                src="https://e7.pngegg.com/pngimages/816/503/png-clipart-apple-watch-series-3-apple-watch-series-1-apple-watch-series-2-apple-electronics-apple-watch-thumbnail.png" />
+            <p>If you are asking about the "Watch" category within the Matter smart home standard, it refers to the
+                interoperability of wearable devices with other smart home gadgets. </p>
+                <button class="btn">Buy Now</button>
+        </div>
+        <div class="one">
+            <h2>Headphones</h2>
+            <img
+                src="https://img.magnific.com/free-photo/headphones-displayed-against-dark-background_157027-4466.jpg?semt=ais_hybrid&w=740&q=80" />
+            <p>The type of headphones you choose significantly affects your daily life—whether you need them for
+                immersive gaming, or healthier long-term hearing. </p>
+                <button class="btn">Buy Now</button>
+        </div>
+
+    </div>
+</body>
+
+</html>

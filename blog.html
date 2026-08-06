@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog by rafiya</title>
+    <link rel="icon" type="image.png"
+        href="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSl6FrwELf3BtprpxU28hZ3UU1PFHe7Kd391vKI1LzqVvznJwgzkfNcNU2nP3UUXjeLnNNxnCxDgpju7Dth_lQfavxewnW18b2RYu1r4OSb4sIHtsQAzkueHNLt" />
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(128, 0, 75);
+
+        }
+
+        .main {
+            display: flex;
+            justify-content: space-between;
+            margin: 4px 40px;
+            color: rgb(128, 0, 75);
+            text-align: center;
+
+        }
+
+        a {
+            color: rgb(128, 0, 75);
+        }
+
+        .anim {
+            position: relative;
+            overflow: hidden;
+            margin: 4px;
+            width: 1320px;
+            height: 600px;
+            background: linear-gradient(135deg, rgb(128, 0, 75), rgb(192, 235, 255));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .anim h1 {
+            position: absolute;
+            color: white;
+            font-size: 48px;
+        }
+
+        .anim img {
+            position: absolute;
+            width: 100%;
+            height: 200%;
+            object-fit: cover;
+            opacity: 0;
+            animation-name: fade;
+            animation-duration: 32s;
+            /* total cycle length */
+            animation-iteration-count: infinite;
+        }
+
+        .m1 {
+            animation-delay: 0s;
+        }
+
+        .m2 {
+            animation-delay: 2s;
+        }
+
+        .m3 {
+            animation-delay: 4s;
+        }
+
+        .m4 {
+            animation-delay: 6s;
+        }
+
+        @keyframes fade {
+            0% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            40% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .anim img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            animation-name: fade;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+        }
+
+        .m1 {
+            animation-delay: 0s;
+        }
+
+        .m2 {
+            animation-delay: 8s;
+        }
+
+        .m3 {
+            animation-delay: 16s;
+        }
+
+        .m4 {
+            animation-delay: 24s;
+        }
+
+        @keyframes fade {
+            0% {
+                opacity: 0;
+            }
+
+            10% {
+                opacity: 1;
+            }
+
+            30% {
+                opacity: 1;
+            }
+
+            40% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 0;
+            }
+        }
+
+        .cards {
+            display: flex;
+            justify-content: space-evenly;
+            gap: 10px;
+            background: rgba(128, 128, 128, 0.295);
+            padding: 200px 60px;
+
+
+        }
+
+        .s1 img {
+            width: 200px;
+            height: 200px;
+            border: 1px solid gray;
+            border-radius: 24px;
+
+        }
+
+        .s1 {
+            background: pink;
+            border: 1px solid gray;
+            padding: 10px;
+            box-shadow: 0px 10px 20px rgb(128, 0, 75);
+            border-radius: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            transition: transform 0.8s ease-in-out;
+        }
+
+        .s1:hover {
+            opacity: 0.6;
+            transform: rotate(360deg);
+
+
+        }
+
+        .three {
+            width: 500px;
+            height: 300px;
+            border: 1px solid rgba(0, 0, 0, 0.74);
+            background-color: rgba(128, 0, 75, 0.185);
+            border-radius: 16px;
+            position: relative;
+            top: 200px;
+            left: 700px;
+            padding: 30px;
+
+        }
+
+        .three {
+            transform: scaleY(30px);
+        }
+
+        .four img {
+            width: 800px;
+            height: 700px;
+            position: absolute;
+            transition: transform 0.8s ease-in-out;
+
+        }
+
+        .four img:hover {
+            opacity: 0.6;
+            transform: scaleY(50px);
+        }
+
+        #formss {
+            padding: 0px 5%;
+        }
+
+        .form-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin: 400px 0px;
+            width: 30vw;
+            border: 2px solid black;
+            background: #fff;
+            border-radius: 16px;
+            padding: 30px;
+            border: 1px solid gray;
+
+        }
+
+        .form-container label {
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: rgb(128, 0, 75);
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            height: 30px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            padding: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            font-size: 14px;
+            background: #f9f9f9;
+            border: 1px solid rgb(128, 0, 75);
+        }
+
+        /* Custom radio buttons */
+        .radio-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+
+        .radio-group label {
+            padding: 8px 16px;
+            border: 2px solid rgb(128, 0, 75);
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: normal;
+            color: rgb(128, 0, 75);
+            background: #eee;
+        }
+
+        .radio-group input[type="radio"]:checked+label {
+            background-color: rgb(128, 0, 75);
+            color: white;
+
+        }
+
+        .form1 {
+            width: 100%;
+            height: 40px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 1px solid rgb(128, 0, 75);
+            padding: 8px;
+            font-size: 14px;
+            background: #f9f9f9;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .btn input {
+            width: 48%;
+            height: 40px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+
+        }
+
+        .btn input[type="submit"] {
+            background: linear-gradient(135deg, rgb(128, 0, 75), rgba(128, 0, 85, 0.493));
+            color: white;
+            border: 1px solid rgb(128, 0, 75);
+        }
+
+        .btn input[type="submit"]:hover {
+            background: #004e82;
+        }
+
+        .btn input[type="reset"] {
+            background: coral;
+            color: white;
+        }
+
+        .btn input[type="reset"]:hover {
+            background: red;
+        }
+
+        /* Footer Styling */
+        .footer {
+            background-color:rgba(255, 192, 203, 0.575);
+            color: black;
+            padding: 40px 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .footer-brand h2 {
+            color: rgb(128, 0, 75);
+            /* Accent color */
+        }
+
+        .footer-links ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links ul li {
+            margin: 8px 0;
+            
+        }
+        h3{
+            color:rgb(128, 0, 75);
+        }
+
+        .footer-links ul li a {
+            color: black;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links ul li a:hover {
+            color: rgb(128, 0, 75);
+        }
+
+        .footer-social a {
+            display: inline-block;
+            margin-right: 15px;
+            color: black;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: rgb(128, 0, 75);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            border-top: 1px solid #444;
+            padding-top: 15px;
+            font-size: 14px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="main">
+            <p>Bags</p>
+            <div>
+                <h1>Publish your passions, your way</h1>
+                <p>Create a unique and beautiful blog easily</p>
+            </div>
+            <p> <a href="#formss">Signin</a></p>
+        </div>
+
+        <div class="anim">
+            <h1>welcome to my bag collection </h1>
+            <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/hand-messenger-bag/q/b/r/handbags-for-women-sling-4-0-pack-of-2-sling-bag-elevation-9-original-imahm9y2caqzymdz.jpeg?q=90"
+                class="m1" />
+            <img src="https://i0.wp.com/walkwayshoes.com/wp-content/uploads/2025/06/66-8357M45.jpg?fit=300%2C300&ssl=1"
+                class="m2" />
+            <img src="https://bag-zone.in/cdn/shop/files/Famous-Designer-Brand-Bags-Women-Leather-Handbags-2022-Luxury-Ladies-Hand-Bags-Purse-Fashion-Shoulder-Bags_f908d207-0818-422b-82a9-5b1e0d51aeb0_1024x1024.webp?v=1745846340"
+                class="m3" />
+            <img src="https://5.imimg.com/data5/SELLER/PDFImage/2023/9/345307390/TW/LB/WD/198542814/ladies-bags.png"
+                class="m4" />
+        </div>
+
+        <h1 style="text-align: center;">Explore Our Brands</h1>
+        <div class="cards">
+
+            <div class="s1">
+                <img
+                    src="https://www.houseofkiyaara.com/cdn/shop/files/kiyaara-DTB-NB-HOK-0001-Dawn-Tote-Bag-Navy-Blue-01_5b4d7920-eab1-4955-a40a-08f3532f1d88.jpg?v=1780840819&width=600" />
+                <h2>Tory Burch</h2>
+                <p>Known for classic American sportswear aesthetics, prominent logos, and functional structures.</p>
+            </div>
+            <div class="s1">
+                <img src="https://www.zestpics.com/cdn/shop/files/SlingBagforWomen-Pink.jpg?v=1717373489" />
+
+                <h2>Louis Vuitton</h2>
+                <p>Iconic for its durable monogram canvas and classic travel-heritage silhouettes.</p>
+            </div>
+            <div class="s1">
+                <img
+                    src="https://diorama.dam-broadcast.com/cdn-cgi/image/width=3000,format=auto,quality=80/pm_11872_1262_1262097-yb7cqtj766-whr.jpg" />
+                <h2>Gucci</h2>
+                <p>Known for bold, maximalist designs, distinct hardware, and Italian craftsmanship.</p>
+            </div>
+        </div>
+
+
+
+
+        <div class="four">
+            <img
+                src="https://images.pexels.com/photos/21897132/pexels-photo-21897132/free-photo-of-hand-bages-shoot-by-dhanno-2024.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" />
+            <div class="three">
+                <h2>The Ultimate Women's Handbag Guide: Types, Styles & Tips to Choose the Perfect Bag</h2>
+                <p>A handbag is more than an accessory—it's a daily essential that reflects your lifestyle and personal
+                    style. This ultimate women's handbag guide explores the most popular bag types, timeless styles,...
+                </p>
+                <p><a
+                        href="https://www.amazon.in/BLUE-WORLD-Women-Handbag-Brown/dp/B0FYZ13169/ref=sr_1_10?crid=2OPVXR4EB2DEJ&dib=eyJ2IjoiMSJ9.0HUutHI9MtVxUYJe_zuMLv_ZppwUpFDZmYdWxykvUf3K70IH4TVxZYGI3vUm1MEHaqY4eQ3OmG2m_6UP04wBlh8cUmp-9vosr_IBcqdusafquN1BLhp3qh69AYwqYYGen1sDVMwWmaxeXPbC-_RfsUT5O77JXSevB6bAz3qc635U7aAGzVRu1LFGW7KCXOGZAZQ2KnbJFNrf8-gmMVokBbBofh9mbdiPMcHlRSP8CQh701gfYcUF2CJA_5r22wjSCk5B17emWqMCCMB7dykUZX6kPNeKjSrZ2pn1aM3FQ_0.0J1etEd_2nQ5kmOSue6rhKOFUUEW5_rTrEeDeo1NnLM&dib_tag=se&keywords=bag%2Bfor%2Bwoman&qid=1782386891&sprefix=bag%2Caps%2C293&sr=8-10&th=1">Read
+                        more</a></p>
+            </div>
+        </div>
+
+
+
+
+
+
+        <div id="formss">
+           
+            <form class="form-container">
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your Name" name="name" required />
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your Email" name="email" required />
+
+                <label>Phone:</label>
+                <input type="tel" placeholder="Enter your Phone" name="phone" required />
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                </div>
+
+                <label>Brands:</label>
+                <select class="form1" required>
+                    <option value="">Select a bag</option>
+                    <option>Louis Vuitton</option>
+                    <option>Chanel</option>
+                    <option>Gucci</option>
+                    <option>Tory Burch</option>
+                </select>
+                <label>City</label>
+                <select class="form1">
+                    <option>Select city</option>
+                    <option>Hyderabad</option>
+                    <option>Banglore</option>
+                    <city>Chennai</city>
+                </select>
+
+
+
+                <div class="btn">
+                    <input type="submit" value="Submit">
+                    <input type="reset" value="Reset">
+                </div>
+            </form>
+           
+            <div><img src="https://studiocreative.in/cdn/shop/articles/Designer_Women_s_Bags_2048x.progressive_08859b56-9b2f-434d-a26e-ba830d831430.jpg?v=1730618479"/></div>
+        </div>
+       
+
+        <footer class="footer">
+            <div class="footer-container">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <h2>BagsHub</h2>
+                    <p>Your one-stop shop for stylish bags.</p>
+                </div>
+
+                <!-- Navigation -->
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">Collections</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy 2026 BagsHub. All rights reserved.</p>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

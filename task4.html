@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/solid.min.js" />
+    <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+    <style>
+      
+        .f1 img{
+            position: absolute;
+            width:98%;
+            height: 98%;
+
+
+        }
+        
+        .f2{
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            gap:30px;
+            justify-content: center;
+            align-items: center;
+            align-content: baseline;
+
+        }
+
+        .fa-brands {
+            animation-name: pay;
+            animation-duration: 8s;
+            animation-iteration-count: infinite;
+            font-size: 1000%;
+            color: green;
+        }
+
+        @keyframes pay {
+            80% {
+                transform: rotate(360deg);
+                color: red;
+            }
+
+            70% {
+                transform: rotate(360deg);
+                color: rgb(217, 255, 0);
+            }
+
+            60% {
+                transform: rotate(360deg);
+                color: darkturquoise;
+            }
+
+        }
+        .fas{
+           font-size: 500%;
+           color: darkmagenta;
+           animation: pay1 ;
+             animation-duration: 8s;
+           
+
+        }
+        @keyframes pay1 {
+            100%{
+                transition-delay: 2ms;
+                transform: scaleY(2);
+            }
+            
+        }
+        .far{
+            font-size: 500%;
+           color: yellow;
+           animation: pay2 ;
+             animation-duration: 8s;
+              animation-iteration-count: infinite;
+        }
+        @keyframes pay2 {
+            100%{
+               transform: rotate(180deg);
+            }
+            
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+
+
+<div>
+    <div class="f1">
+   <img src="images/image.png"/>
+   </div>
+   <div class="f2">
+    <i class='fas fa-paper-plane'></i>
+
+    <i class="fa-brands fa-amazon"></i>
+    <i class='far fa-grin-hearts'></i>
+</div>
+</div>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+      background: rgba(0, 0, 0, 0.925);
+
+    }
+
+    .first {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid gray;
+      box-shadow: 0px 10px 40px orangered;
+      border-radius: 24%;
+      width: 500px;
+      height: 500px;
+
+    }
+
+    .first img {
+      position: absolute;
+      width: 500px;
+      height: 600px;
+
+    }
+
+    .two {
+      animation-name: twoo;
+      animation-duration: 20s;
+      animation-iteration-count: infinite;
+
+    }
+
+    @keyframes twoo {
+      0% {
+        opacity: 1;
+      }
+
+      20% {
+        opacity: 0;
+      }
+
+      25% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .three {
+      animation-name: thre;
+      animation-duration: 20s;
+      animation-iteration-count: infinite;
+
+    }
+
+    @keyframes thre {
+      0% {
+        opacity: 0;
+      }
+
+      25% {
+        opacity: 0;
+      }
+
+      30% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      55% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 1;
+      }
+    }
+
+    .four {
+      animation-name: fourr;
+      animation-duration: 20s;
+      animation-iteration-count: infinite;
+    }
+
+    @keyframes fourr {
+      0% {
+        opacity: 1;
+      }
+
+      55% {
+        opacity: 0;
+      }
+
+      60% {
+        opacity: 0;
+      }
+
+      80% {
+        opacity: 1;
+      }
+
+      85% {
+        opacity: 0;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    .five {
+      animation-name: fivee;
+      animation-duration: 20s;
+      animation-iteration-count: infinite;
+    }
+
+    @keyframes fivee {
+      0% {
+        opacity: 0;
+      }
+
+      75% {
+        opacity: 0;
+      }
+
+      90% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div>
+  <div class="first">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbJRwz-TOxbO9yE6juUQ_8K6bS57A_UIXtE9SxZyMZZiEaSCavbPlXKLc&s=10" class="two" />
+    <img src="https://maujitrip.com/uploads/blog/1726035360_popular_pilgrimage_destinations_in_india_1.jpg"
+      class="three" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVgrGHLt2CvEiVoK2aXSxZ9TPMgAVYy_iFt02rayOKRw&s=10" class="four" />
+    <img src="https://t3.ftcdn.net/jpg/02/73/57/98/360_F_273579889_f7henq3zGkty3VwdfuH96GnDLt9QDKBi.jpg" class="five" />
+  </div>
+  
+
+  </div>
+</body>
+
+</html>

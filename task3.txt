@@ -1,0 +1,8 @@
+shaik rafiya kowsar
+a={"ap":"vizag","telangana":"hyderabad","tamilnadu":"chennai"}
+b=a.pop("telangana")
+print(a)
+a={'course':'FullStackPython'} 
+b=a['course'][::2]
+print(b)
+welcome to my world

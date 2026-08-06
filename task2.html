@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centered Photo with Animation</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: #f0f0f0;
+    }
+
+    img {
+      width: 200px;
+      border-radius: 50%;
+      animation: fadeIn 2s ease-in-out;
+      border: 2px solid rgba(128, 128, 128, 0.288);
+      box-shadow: 2px 4px 8px rgba(119, 0, 255, 0.842);
+    }
+    img:hover {
+      transform: scale(1.1);
+      transition: transform 0.3s ease-in-out;
+    }
+
+    h2 {
+      margin-top: 20px;
+      font-family: Arial, sans-serif;
+      color: rgba(119, 0, 255, 0.842);
+      
+    }
+
+    
+  </style>
+</head>
+<body>
+  <img src="images/photo.png" alt="My Photo">
+  <h2>Photographer</h2>
+</body>
+</html>

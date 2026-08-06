@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      background: #f0f0f5;
+      min-height: 100vh;
+            background: linear-gradient(135deg, #a00dadee,rgba(128, 0, 85, 0.493));
+
+    }
+
+    .form-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 30vw;
+      border: 2px solid #ddd;
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      border:1px solid gray;
+      
+    }
+
+    .form-container label {
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #a00dad; 
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select {
+      width: 100%;
+      height: 30px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #aaa;
+      padding: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      font-size: 14px;
+      background: #f9f9f9;
+       border: 1px solid #a00dad;
+    }
+
+    /* Custom radio buttons */
+    .radio-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    /* .radio-group input[type="radio"] {
+      display: none;
+    } */
+
+    .radio-group label {
+      padding: 8px 16px;
+      border: 2px solid #a00dad; 
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: normal;
+      color: #a00dad;
+      background: #eee; 
+    }
+
+    .radio-group input[type="radio"]:checked + label {
+      background-color: #a00dad;
+      color: white;
+       
+    }
+
+    .form1 {
+      width: 100%;
+      height: 40px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+       border: 1px solid #a00dad;
+      padding: 8px;
+      font-size: 14px;
+      background: #f9f9f9;
+    }
+
+    .btn {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+    }
+
+    .btn input {
+      width: 48%;
+      height: 40px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+       
+    }
+
+    .btn input[type="submit"] {
+      background: linear-gradient(135deg, #a00dad,rgba(128, 0, 85, 0.493));
+      color: white;
+      border: 1px solid #a00dad;
+    }
+
+    .btn input[type="submit"]:hover {
+      background: #7e0082; 
+    }
+
+    .btn input[type="reset"] {
+      background: #808080; 
+      color: white;
+    }
+
+    .btn input[type="reset"]:hover {
+      background: #606060; 
+    }
+  </style>
+</head>
+
+<body>
+  <div>
+    <form class="form-container">
+      <label>Name:</label>
+      <input type="text" placeholder="Enter your Name" name="name" required />
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your Email" name="email" required />
+
+      <label>Phone:</label>
+      <input type="tel" placeholder="Enter your Phone" name="phone" required />
+
+      <label>Gender:</label>
+      <div class="radio-group">
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+      </div>
+
+      <label>Course:</label>
+      <select class="form1" required>
+        <option value="">Select a course</option>
+        <option>Java Full Stack</option>
+        <option>Python Full Stack</option>
+        <option>MERN Stack</option>
+        <option>MEAN Stack</option>
+      </select>
+
+      <div class="btn">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>

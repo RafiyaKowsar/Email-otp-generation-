@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .m {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            width: 500px;
+            height: 580px;
+
+
+        }
+
+        .m img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+
+        }
+
+        .m1 {
+
+            animation-name: pay1;
+            animation-duration: 10s;
+            animation-delay: 5s;
+            animation-iteration-count: infinite;
+        }
+
+        .m2 {
+
+            animation-name: pay2;
+            animation-iteration-count: infinite;
+            animation-duration: 10s;
+            animation-delay: 5s;
+
+        }
+
+        @keyframes pay1 {
+            0% {
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0;
+
+            }
+
+            100% {
+                opacity: 1;
+            }
+
+        }
+
+        @keyframes pay2 {
+            0% {
+                opacity: 1;
+            }
+
+            25% {
+                opacity: 0;
+            }
+
+            50% {
+                opacity: 1;
+
+            }
+
+            100% {
+                opacity: 0;
+            }
+
+
+        }
+
+        .m3 {
+            animation-name: pay3;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+
+        .m4 {
+            animation-name: pay4;
+            animation-duration: 5s;
+           
+            animation-iteration-count: infinite;
+        }
+
+        .m11 {
+            position: relative;
+            width: 400px;
+            height: 300px;
+            overflow: hidden;
+            border: 2px solid gray;
+        }
+
+        .m11 img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        @keyframes pay3 {
+            from {
+                transform: translateX(-100%);
+            }
+
+            to {
+                transform: translateX(100%);
+            }
+        }
+
+        @keyframes pay4 {
+            from {
+                transform: translateX(100%);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="m">
+            <img src="https://cdn.britannica.com/35/3635-050-96241EC1/Scarlet-macaw-ara-macao.jpg" class="m1" />
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSirIvXi4at9IrdMedLWFSW8x-vy_Z7YTQl0A4pSx_9EFrhD0lXwc-q5l0&s=10"
+                class="m2" />
+            <div class="m11">
+                
+                <img src="https://cdn.britannica.com/93/3393-050-C0C1DB5F/Rainbow-lorikeet.jpg" class="m3" />
+                <img src="https://thumbs.dreamstime.com/b/birds-animals-red-scarlet-macaw-parrot-travel-tourism-thail-closeup-portrait-bright-colorful-green-winged-sitting-branch-to-65226751.jpg"
+                    class="m4" />
+
+            </div>
+        </div>
+
+
+</body>
+
+</html>
